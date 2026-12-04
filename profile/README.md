@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/cosmic-utils/.github/refs/heads/main/profile/cosmic-orbit-header.svg" alt="COSMIC Orbit logo">
+  <img src="https://raw.githubusercontent.com/cosmic-ext-orbit/.github/refs/heads/main/profile/cosmic-orbit-header.svg" alt="COSMIC Orbit logo">
 </div>
 </br>
 <p align="center">
@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://cosmic-utils.github.io/">Explore the project catalog</a> ·
-  <a href="https://cosmic-utils.github.io/contribute/">Submit a project</a> ·
+  <a href="https://orbit.system76.com/">Explore the project catalog</a> ·
+  <a href="https://orbit.system76.com/contribute/">Submit a project</a> ·
   <a href="https://chat.pop-os.org/pop-os/channels/cosmic-utils">Join the conversation on Mattermost</a>
 </p>
 
